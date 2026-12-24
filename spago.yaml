@@ -1,0 +1,45 @@
+package:
+  name: free
+  dependencies:
+    - catenable-lists
+    - control
+    - either
+    - foldable-traversable
+    - maybe
+    - prelude
+    - tailrec
+    - transformers
+    - tuples
+    - unsafe-coerce
+  test:
+    main: Test.Main
+    dependencies:
+      - assert
+      - console
+      - effect
+      - identity
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    assert:
+      git: "https://github.com/0x000000000000000000001/pypurs-assert.git"
+      ref: "main"
+    catenable-lists:
+      git: "https://github.com/0x000000000000000000001/pypurs-catenable-lists.git"
+      ref: "main"
+    console:
+      git: "https://github.com/0x000000000000000000001/pypurs-console.git"
+      ref: "main"
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    foldable-traversable:
+      git: "https://github.com/0x000000000000000000001/pypurs-foldable-traversable.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
+    unsafe-coerce:
+      git: "https://github.com/0x000000000000000000001/pypurs-unsafe-coerce.git"
+      ref: "main"

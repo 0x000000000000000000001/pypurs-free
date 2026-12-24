@@ -6,3 +6,7 @@
 /output/
 package-lock.json
 /tmp/
+.spago/
+__pycache__/
+.pytest_cache/
+.venv/
